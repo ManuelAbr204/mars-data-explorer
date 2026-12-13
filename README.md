@@ -1,5 +1,15 @@
 # 🔴 Mars Data Explorer
 
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+[![Python Tests](https://github.com/ManuelAbr204/mars-data-explorer/actions/workflows/tests.yml/badge.svg)](https://github.com/ManuelAbr204/mars-data-explorer/actions/workflows/tests.yml)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
+![Tests](https://img.shields.io/badge/Tests-19-green)
+![Dashboard Overview](assets/screenshots/screen1.png)
+![Weather Analysis](assets/screenshots/screen2.png)
+![Impact Craters](assets/screenshots/screen3.png)
+
+
+
 **Exploring the Red Planet through data.**
 
 An independent planetary data science project combining Curiosity rover weather observations with a global catalog of Martian impact craters.
@@ -68,13 +78,31 @@ Latitude bands are normalized by their spherical surface area to account for the
 ![Crater Density by Latitude](outputs/figures/06_crater_density_latitude.png)
 
 ## Interactive Dashboard
-
+The dashboard runs locally. A public cloud deployment
+is currently unavailable because the crater data
+provider rejects automated download requests.
 The Streamlit application includes four sections:
 
 - Mission Overview
 - Weather Analysis
 - Impact Craters
 - Data & Methodology
+
+### Weather Analysis
+
+Explore seasonal atmospheric patterns, temperature
+anomalies and interactive mission-sol filtering.
+
+![Weather Analysis](assets/screenshots/dashboard_weather.png)
+
+### Impact Crater Analysis
+
+Explore the global distribution of 384,345 Martian
+impact craters with interactive diameter filtering
+and area-normalized geographic analysis.
+
+![Impact Crater Analysis](assets/screenshots/dashboard_craters.png)
+
 
 Features include dynamic mission-sol filtering, crater diameter filtering, interactive Plotly visualizations, anomaly inspection and weather data export.
 
