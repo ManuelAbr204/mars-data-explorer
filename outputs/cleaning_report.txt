@@ -1,0 +1,161 @@
+MARS DATA EXPLORER
+==================================================
+Downloaded 4745 records.
+
+DATA CLEANING REPORT
+==================================================
+Original records: 4745
+Processed records: 4745
+Removed records: 0
+
+First sol: 1
+Last sol: 4995
+
+Missing values per column:
+id                              0
+terrestrial_date                0
+sol                             0
+ls                              0
+season                          0
+min_temp                       28
+max_temp                       28
+pressure                       27
+pressure_string                 3
+abs_humidity                 4745
+wind_speed                   4745
+wind_direction               4745
+atmo_opacity                    3
+sunrise                         0
+sunset                          0
+local_uv_irradiance_index      27
+min_gts_temp                   29
+max_gts_temp                   29
+temperature_range              28
+min_temp_rolling_median         8
+min_temp_deviation             31
+min_temp_outlier               31
+dtype: int64
+
+Missing values in percent:
+id                             0.00
+terrestrial_date               0.00
+sol                            0.00
+ls                             0.00
+season                         0.00
+min_temp                       0.59
+max_temp                       0.59
+pressure                       0.57
+pressure_string                0.06
+abs_humidity                 100.00
+wind_speed                   100.00
+wind_direction               100.00
+atmo_opacity                   0.06
+sunrise                        0.00
+sunset                         0.00
+local_uv_irradiance_index      0.57
+min_gts_temp                   0.61
+max_gts_temp                   0.61
+temperature_range              0.59
+min_temp_rolling_median        0.17
+min_temp_deviation             0.65
+min_temp_outlier               0.65
+dtype: float64
+
+Duplicate sol entries:
+0
+
+Cleaned data types:
+id                                   object
+terrestrial_date             datetime64[ns]
+sol                                   int64
+ls                                    int64
+season                               object
+min_temp                            float64
+max_temp                            float64
+pressure                            float64
+pressure_string                      object
+abs_humidity                        float64
+wind_speed                          float64
+wind_direction                       object
+atmo_opacity                         object
+sunrise                              object
+sunset                               object
+local_uv_irradiance_index            object
+min_gts_temp                        float64
+max_gts_temp                        float64
+temperature_range                   float64
+min_temp_rolling_median             float64
+min_temp_deviation                  float64
+min_temp_outlier                    boolean
+dtype: object
+
+Statistical overview:
+               sol           ls  ...  abs_humidity  wind_speed
+count  4745.000000  4745.000000  ...           0.0         0.0
+mean   2503.885564   173.027608  ...           NaN         NaN
+std    1439.444817   104.277959  ...           NaN         NaN
+min       1.000000     0.000000  ...           NaN         NaN
+25%    1257.000000    82.000000  ...           NaN         NaN
+50%    2510.000000   168.000000  ...           NaN         NaN
+75%    3748.000000   263.000000  ...           NaN         NaN
+max    4995.000000   359.000000  ...           NaN         NaN
+
+[8 rows x 9 columns]
+
+Missing mission sols: 250
+Removed empty columns: ['abs_humidity', 'wind_speed', 'wind_direction']
+
+OUTLIER DETECTION REPORT
+==================================================
+Assessed records: 4714
+Suspicious readings: 43
+Unassessed records: 31
+Outlier percentage: 0.91%
+
+Suspicious temperature readings:
+ sol terrestrial_date  min_temp  min_temp_rolling_median  min_temp_deviation
+2204       2018-10-18     -56.0                    -72.5                16.5
+2333       2019-02-28     -57.0                    -73.0                16.0
+2803       2020-06-25    -100.0                    -67.0                33.0
+2805       2020-06-27     -99.0                    -67.0                32.0
+2844       2020-08-06     -99.0                    -68.0                31.0
+2991       2021-01-04    -100.0                    -73.0                27.0
+3325       2021-12-13     -98.0                    -75.0                23.0
+4087       2024-02-04     -98.0                    -72.0                26.0
+4089       2024-02-06     -96.0                    -72.0                24.0
+4092       2024-02-09     -99.0                    -72.0                27.0
+4094       2024-02-11    -100.0                    -71.0                29.0
+4174       2024-05-03     -99.0                    -68.0                31.0
+4175       2024-05-04     -98.0                    -69.0                29.0
+4179       2024-05-08     -96.0                    -69.0                27.0
+4186       2024-05-16     -98.0                    -69.0                29.0
+4188       2024-05-18     -98.0                    -69.0                29.0
+4204       2024-06-03     -99.0                    -71.0                28.0
+4208       2024-06-07     -98.0                    -72.0                26.0
+4221       2024-06-21    -100.0                    -72.0                28.0
+4222       2024-06-22     -96.0                    -72.0                24.0
+4226       2024-06-26     -96.0                    -72.0                24.0
+4263       2024-08-03     -99.0                    -72.0                27.0
+4274       2024-08-14    -100.0                    -72.0                28.0
+4282       2024-08-22     -98.0                    -72.0                26.0
+4294       2024-09-04     -99.0                    -72.0                27.0
+4298       2024-09-08    -100.0                    -72.0                28.0
+4432       2025-01-23     -98.0                    -75.0                23.0
+4771       2026-01-07     -44.0                    -71.5                27.5
+4780       2026-01-16     -98.0                    -70.0                28.0
+4781       2026-01-17    -100.0                    -69.0                31.0
+4792       2026-01-28    -100.0                    -68.0                32.0
+4806       2026-02-12     -98.0                    -67.0                31.0
+4808       2026-02-14     -99.0                    -67.0                32.0
+4809       2026-02-15     -94.0                    -67.0                27.0
+4817       2026-02-23     -98.0                    -67.0                31.0
+4821       2026-02-27     -99.0                    -68.0                31.0
+4823       2026-03-01     -99.0                    -68.0                31.0
+4835       2026-03-14     -99.0                    -68.0                31.0
+4839       2026-03-18     -99.0                    -68.0                31.0
+4841       2026-03-20     -98.0                    -68.0                30.0
+4844       2026-03-23    -100.0                    -68.0                32.0
+4847       2026-03-26     -98.0                    -68.0                30.0
+4852       2026-03-31    -100.0                    -68.0                32.0
+
+Data successfully saved!

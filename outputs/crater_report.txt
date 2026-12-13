@@ -1,0 +1,68 @@
+MARS CRATER ANALYSIS
+==================================================
+Original crater records: 384345
+
+Available columns:
+['CRATER_ID', 'LATITUDE_CIRCLE_IMAGE', 'LONGITUDE_CIRCLE_IMAGE', 'LATITUDE_ELLIPSE_IMAGE', 'LONGITUDE_ELLIPSE_IMAGE', 'DIAM_CIRCLE_IMAGE', 'DIAM_CIRCLE_SD_IMAGE', 'DIAM_ELLIPSE_MAJOR_IMAGE', 'DIAM_ELLIPSE_MINOR_IMAGE', 'DIAM_ELLIPSE_ECCEN_IMAGE', 'DIAM_ELLIPSE_ELLIP_IMAGE', 'DIAM_ELLIPSE_ANGLE_IMAGE', 'LATITUDE_CIRCLE_TOPOG', 'LONGITUDE_CIRCLE_TOPOG', 'DIAM_CIRCLE_TOPOG', 'DIAM_CIRCLE_SD_TOPOG', 'DEPTH_RIM_TOPOG', 'DEPTH_RIM_SD_TOPOG', 'DEPTH_SURFACE_TOPOG', 'DEPTH_SURFACE_SD_TOPOG', 'DEPTH_FLOOR_TOPOG', 'DEPTH_FLOOR_SD_TOPOG', 'DEPTH_RIMFLOOR_TOPOG', 'DEPTH_RIMHEIGHT_TOPOG', 'DEPTH_SURFFLOOR_TOPOG', 'PTS_USED_RIM_IMAGE', 'PTS_USED_RIM_TOPOG', 'PTS_USED_SURFACE', 'PTS_USED_FLOOR', 'PTS_USED_LOBE_1', 'PTS_USED_LOBE_2', 'PTS_USED_LOBE_3', 'PTS_USED_LOBE_4', 'PTS_USED_LOBE_5', 'NUMBER_LOBES', 'MORPHOLOGY_CRATER_1', 'MORPHOLOGY_CRATER_2', 'MORPHOLOGY_CRATER_3', 'MORPHOLOGY_EJECTA_1', 'MORPHOLOGY_EJECTA_2', 'MORPHOLOGY_EJECTA_3', 'MORPHOLOGY_EJECTA_COMMENTS', 'DEGRADATION_STATE', 'CONFIDENCE_IMPACT_CRATER', 'LAYER_1_PERIMETER', 'LAYER_1_AREA', 'LAYER_1_LOBATENESS', 'LAYER_1_EJECTARAD_EQUIV', 'LAYER_1_EJECTARAD_REL', 'LAYER_2_PERIMETER', 'LAYER_2_AREA', 'LAYER_2_LOBATENESS', 'LAYER_2_EJECTARAD_EQUIV', 'LAYER_2_EJECTARAD_REL', 'LAYER_3_PERIMETER', 'LAYER_3_AREA', 'LAYER_3_LOBATENESS', 'LAYER_3_EJECTARAD_EQUIV', 'LAYER_3_EJECTARAD_REL', 'LAYER_4_PERIMETER', 'LAYER_4_AREA', 'LAYER_4_LOBATENESS', 'LAYER_4_EJECTARAD_EQUIV', 'LAYER_4_EJECTARAD_REL', 'LAYER_5_PERIMETER', 'LAYER_5_AREA', 'LAYER_5_LOBATENESS', 'LAYER_5_EJECTARAD_EQUIV', 'LAYER_5_EJECTARAD_REL', 'CRATER_NAME']
+
+Missing values:
+crater_id      0
+latitude       0
+longitude      0
+diameter_km    0
+dtype: int64
+
+Cleaned crater records: 384345
+Removed records: 0
+
+Crater diameter statistics (km):
+count    384345.000000
+mean          3.556673
+std           8.591972
+min           1.000000
+25%           1.180000
+50%           1.530000
+75%           2.550000
+max        1164.220000
+Name: diameter_km, dtype: float64
+
+Craters by hemisphere:
+hemisphere
+Southern    233451
+Northern    150894
+Name: count, dtype: int64
+Saved: 05_global_crater_map.png
+Saved: 06_crater_density_latitude.png
+Saved: 07_crater_diameter_distribution.png
+Saved: 08_hemisphere_comparison.png
+
+Largest five craters:
+crater_id  latitude  longitude  diameter_km hemisphere
+30-000000   -85.075     91.590      1164.22   Southern
+19-000000   -18.240    -26.912      1096.65   Southern
+19-000001   -25.097    -32.734       624.50   Southern
+20-000000    -6.130     12.963       512.75   Southern
+21-000000   -13.882     55.582       467.25   Southern
+
+Crater density by latitude:
+ latitude_min  latitude_max  crater_count  surface_area_km2  craters_per_million_km2
+          -90           -80           631        1096662.91                   575.38
+          -80           -70          6983        3256667.19                  2144.22
+          -70           -60         13528        5317719.29                  2543.95
+          -60           -50         18758        7217195.18                  2599.07
+          -50           -40         25392        8897380.24                  2853.87
+          -40           -30         34577       10307222.91                  3354.64
+          -30           -20         46504       11403885.82                  4077.91
+          -20           -10         46156       12154047.43                  3797.58
+          -10             0         40922       12534914.47                  3264.64
+            0            10         32364       12534914.47                  2581.91
+           10            20         30414       12154047.43                  2502.38
+           20            30         28990       11403885.82                  2542.12
+           30            40         23365       10307222.91                  2266.86
+           40            50         14162        8897380.24                  1591.70
+           50            60         10800        7217195.18                  1496.43
+           60            70          7975        5317719.29                  1499.70
+           70            80          2780        3256667.19                   853.63
+           80            90            44        1096662.91                    40.12
+
+Crater analysis successfully completed!

@@ -1,0 +1,28 @@
+
+# Virtual environments
+.venv/
+.venv-py39/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# macOS files
+.DS_Store
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# VS Code settings
+.vscode/
